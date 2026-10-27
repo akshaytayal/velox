@@ -926,7 +926,9 @@ Common Options
    * - ``ignore_missing_files``
      - bool
      - false
-     - If true, splits that refer to missing files don't generate errors and are processed as empty splits. Session: ``ignore_missing_files``.
+     - If true, splits that refer to missing files don't generate errors and are processed as empty splits.
+       Split-specific ignore missing files setting, when present, takes precedence over this setting.
+       Session: ``ignore_missing_files``.
    * - ``max-coalesced-bytes``
      - integer
      - 128MB
